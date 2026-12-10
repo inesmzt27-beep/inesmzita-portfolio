@@ -12,6 +12,8 @@ export type Project = {
   accent: 'blush' | 'mauve' | 'lavender' | 'dusty';
 };
 
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 export const PROJECTS: Project[] = [
   {
     id: 'biblionova',
@@ -24,7 +26,7 @@ export const PROJECTS: Project[] = [
       'Understanding how to develop a web application, collaborate on a project, and integrate AI-powered features into a website.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Node.js'],
     year: '',
-    images: ['/bib_1.jpeg', '/bib2.jpeg', '/bib3.jpeg', '/bib4.jpeg', '/bib5.jpeg'],
+    images: [asset('bib_1.jpeg'), asset('bib2.jpeg'), asset('bib3.jpeg'), asset('bib4.jpeg'), asset('bib5.jpeg')],
     accent: 'blush',
   },
   {
@@ -38,7 +40,7 @@ export const PROJECTS: Project[] = [
       'Strengthening my front-end development skills, improving my understanding of website structure and design, and gaining experience in developing a complete website independently.',
     technologies: ['HTML', 'CSS', 'JavaScript'],
     year: '',
-    images: ['/infolab1.png', '/infolab2.png', '/infolab3.png', '/infolab4.png'],
+    images: [asset('infolab1.png'), asset('infolab2.png'), asset('infolab3.png'), asset('infolab4.png')],
     accent: 'mauve',
   },
 ];

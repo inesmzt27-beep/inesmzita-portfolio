@@ -39,7 +39,7 @@ export default function About({ t }: { t: T }) {
               <rect x="210" y="150" width="110" height="11" rx="5.5" fill="#EADBE8" />
               {/* abstract interface content: avatar + lines + chart */}
               <circle cx="205" cy="215" r="24" fill="#B995B8" />
-              <image href="/ma_photo.png" x="181" y="191" width="48" height="48" preserveAspectRatio="xMidYMid slice" clipPath="url(#about-portrait-clip)" />
+              <image href={`${import.meta.env.BASE_URL}ma_photo.png`} x="181" y="191" width="48" height="48" preserveAspectRatio="xMidYMid slice" clipPath="url(#about-portrait-clip)" />
               <circle cx="205" cy="215" r="24" fill="none" stroke="#854F6C" strokeWidth="1.5" />
               <rect x="242" y="200" width="84" height="7" rx="3.5" fill="#D6BED8" />
               <rect x="242" y="216" width="66" height="7" rx="3.5" fill="#EADBE8" />

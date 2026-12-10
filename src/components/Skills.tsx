@@ -91,7 +91,7 @@ export default function Skills({ t }: { t: T }) {
           })}
         </div>
 
-        <div className="reveal mt-14 border-t border-plum/15 pt-8 dark:border-cream/15">
+        <div className="reveal mt-16 rounded-2xl border border-plum/20 bg-lavender/35 px-5 py-7 shadow-[0_18px_40px_-32px_rgba(82,43,91,0.55)] dark:border-cream/15 dark:bg-night-raised/45 sm:px-7">
           <div className="mb-5 flex items-baseline justify-between gap-4">
             <p className="text-[11px] font-semibold uppercase tracking-[0.32em] text-plum/70 dark:text-blush/80">{t.languagesLabel}</p>
             <span className="font-mono text-[10px] tracking-widest text-dusty/70">LANG</span>

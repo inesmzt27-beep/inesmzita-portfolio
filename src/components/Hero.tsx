@@ -43,16 +43,16 @@ export default function Hero({ t, name }: { t: T; name: string }) {
           <svg viewBox="0 0 400 400" className="h-full w-full" aria-hidden="true">
             <defs>
               <clipPath id="hero-portrait-clip">
-                <circle cx="200" cy="190" r="76" />
+                <circle cx="200" cy="190" r="100" />
               </clipPath>
             </defs>
             <circle cx="200" cy="190" r="150" fill="#EADBE8" />
             <circle cx="200" cy="190" r="150" fill="none" stroke="#B995B8" strokeWidth="1.2" strokeDasharray="4 8" className="origin-center animate-spin-slow motion-reduce:animate-none" />
             <path d="M90 260c40-70 120-110 200-90-30 70-110 110-200 90Z" fill="#DFB6B2" opacity="0.75" />
             <path d="M120 140c30-40 90-55 140-30-25 45-85 60-140 30Z" fill="#D6BED8" opacity="0.9" />
-            <circle cx="200" cy="190" r="78" fill="#B995B8" opacity="0.75" />
-            <image href="/ma_photo.png" x="124" y="114" width="152" height="152" preserveAspectRatio="xMidYMid slice" clipPath="url(#hero-portrait-clip)" />
-            <circle cx="200" cy="190" r="76" fill="none" stroke="#522B5B" strokeWidth="2" />
+            <circle cx="200" cy="190" r="102" fill="#F7EEE9" opacity="0.96" />
+            <image href={`${import.meta.env.BASE_URL}ma_photo.png`} x="100" y="90" width="200" height="200" preserveAspectRatio="xMidYMid slice" clipPath="url(#hero-portrait-clip)" style={{ filter: 'saturate(0.92) contrast(1.05) brightness(1.03)' }} />
+            <circle cx="200" cy="190" r="100" fill="none" stroke="#522B5B" strokeWidth="2" />
             <circle cx="285" cy="130" r="34" fill="#854F6C" />
             <circle cx="285" cy="130" r="12" fill="#F7EEE9" opacity="0.9" />
             <circle cx="120" cy="300" r="46" fill="#522B5B" opacity="0.92" />

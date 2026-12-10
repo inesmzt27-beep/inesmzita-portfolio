@@ -14,7 +14,7 @@ const en = {
   film: { label: 'A creative universe, frame by frame' },
   about: {
     tag: 'About me',
-    title: 'Curious by nature, creative by choice.',
+    title: 'Between Creativity & Technology',
     p1: 'I am a second-year Business Computing student specializing in E-Business at ESSECT. Passionate about the digital world and new technologies, I enjoy exploring web development, digital innovation and creative ideas.',
     p2: 'Curious and adaptable, I am always eager to learn, improve my skills and take on new challenges. I am particularly interested in combining technology, creativity and problem-solving to create useful digital solutions.',
     p3: '',
@@ -89,7 +89,7 @@ const fr: typeof en = {
   film: { label: 'Un univers creatif, image par image' },
   about: {
     tag: 'A propos',
-    title: 'Curieuse de nature, creative par choix.',
+    title: 'Entre creativite et technologie',
     p1: "Je suis etudiante en deuxieme annee d informatique de gestion, specialisee en E-Business a l ESSECT. Passionnee par le monde numerique et les nouvelles technologies, j aime explorer le developpement web, l innovation digitale et les idees creatives.",
     p2: "Curieuse et adaptable, je suis toujours motivee pour apprendre, ameliorer mes competences et relever de nouveaux defis. Je m interesse particulierement a la combinaison de la technologie, de la creativite et de la resolution de problemes pour creer des solutions numeriques utiles.",
     p3: '',

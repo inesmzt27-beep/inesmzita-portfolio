@@ -39,8 +39,8 @@ export default function Nav({ lang, dark, labels, onToggleLang, onToggleDark }: 
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-        <a href="#home" className="font-serif-display text-xl tracking-wide text-plum transition-colors hover:text-grape dark:text-blush sm:text-2xl">
-          Ines<span className="text-blush">.</span>
+        <a href="#home" className="font-serif-display text-[1.35rem] tracking-wide text-plum transition-colors hover:text-grape dark:text-blush sm:text-[1.65rem]">
+          Ines Mzita<span className="text-blush">.</span>
         </a>
 
         <div className="hidden items-center gap-7 lg:flex">
