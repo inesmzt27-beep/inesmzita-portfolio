@@ -1,10 +1,10 @@
+
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { fileURLToPath, URL } from 'node:url';
 
-// https://vitejs.dev/config/
 export default defineConfig({
-  base: './',
+  base: '/inesmzita-portfolio/',
   plugins: [react()],
   resolve: {
     alias: {
@@ -15,3 +15,4 @@ export default defineConfig({
     exclude: ['lucide-react'],
   },
 });
+
