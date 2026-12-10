@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  @apply bg-cream text-ink font-sans antialiased;
+}
+
+.dark body {
+  @apply bg-night text-cream;
+}
+
+::selection {
+  @apply bg-plum text-cream;
+}
+
+.font-serif-display {
+  font-family: 'Fraunces', Georgia, serif;
+  font-optical-sizing: auto;
+  line-height: 1.1;
+}
+
+/* entrance animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* film strip edge */
+.film-edge {
+  background-image: radial-gradient(circle, currentColor 1.6px, transparent 1.7px);
+  background-size: 16px 100%;
+  background-position: center;
+  background-repeat: repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-marquee,
+  .animate-float-slow,
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}

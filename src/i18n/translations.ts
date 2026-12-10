@@ -1,0 +1,153 @@
+export type Lang = 'en' | 'fr';
+
+const en = {
+  nav: { home: 'Home', about: 'About', journey: 'Journey', skills: 'Skills', projects: 'Projects', contact: 'Contact', explore: 'Explore my work' },
+  hero: {
+    role: 'Business Computing Student',
+    headlineA: 'A creative mind',
+    headlineB: 'in a digital world.',
+    intro: 'I am Ines, a Business Computing student fascinated by the place where technology meets imagination. I explore how thoughtful design, data and digital innovation can shape experiences people remember.',
+    cta: 'Explore my work',
+    ctaSecondary: 'Get in touch',
+    scroll: 'Scroll',
+  },
+  film: { label: 'A creative universe, frame by frame' },
+  about: {
+    tag: 'About me',
+    title: 'Curious by nature, creative by choice.',
+    p1: 'I am a second-year Business Computing student specializing in E-Business at ESSECT. Passionate about the digital world and new technologies, I enjoy exploring web development, digital innovation and creative ideas.',
+    p2: 'Curious and adaptable, I am always eager to learn, improve my skills and take on new challenges. I am particularly interested in combining technology, creativity and problem-solving to create useful digital solutions.',
+    p3: '',
+    facts: [
+      { k: 'Studies', v: 'Business Computing — E-Business' },
+      { k: 'School', v: 'ESSECT — second year' },
+      { k: 'Interests', v: 'Web development & digital innovation' },
+      { k: 'Mindset', v: 'Curious, adaptable, creative' },
+    ],
+  },
+  journey: {
+    tag: 'My journey',
+    title: 'Milestones along the way.',
+    subtitle: 'The chapters that shaped my path so far.',
+    items: [
+      { year: '2026 – Present', title: "Bachelor's Degree in Business Computing – E-Business", text: 'ESSECT – Higher School of Economic and Commercial Sciences of Tunis. Second-year student.' },
+      { year: '2024 – 2025', title: 'Baccalaureate in Mathematics', text: 'Tunisian Baccalaureate.' },
+    ],
+  },
+  skills: {
+    tag: 'Skills & tools',
+    title: 'What I bring to the table.',
+    languagesLabel: 'Languages',
+    groups: [
+      { title: 'Programming & Web Development', items: ['C', 'Java (Currently Learning)', 'HTML', 'CSS', 'JavaScript', 'Node.js'] },
+      { title: 'Databases & Data', items: ['SQL', 'Oracle'] },
+      { title: 'Digital Technologies & Creative Tools', items: ['Canva', 'Miro', 'Justinmind', 'Microsoft Word', 'Microsoft Excel', 'Microsoft PowerPoint'] },
+      { title: 'Soft Skills', items: ['Curiosity', 'Teamwork', 'Communication', 'Creativity', 'Adaptability'] },
+    ],
+    languages: [
+      { name: 'Arabic', level: 'Native' },
+      { name: 'French', level: 'B1 (Intermediate)' },
+      { name: 'English', level: 'A2 (Elementary)' },
+      { name: 'Spanish', level: 'Basic knowledge' },
+    ],
+  },
+  projects: {
+    tag: 'Selected projects',
+    title: 'Ideas brought to life.',
+    subtitle: 'A selection of projects from my Business Computing journey.',
+    gallery: 'Gallery',
+    watch: 'Watch the demo',
+    projectType: 'Project type',
+    technologies: 'Technologies',
+    description: 'Description',
+    whatLearned: 'What I Learned',
+    mediaPlaceholder: 'Media will be added soon',
+    explore: 'Explore project',
+    close: 'Close',
+  },
+  contact: {
+    tag: 'Contact',
+    title: 'Let us create something together.',
+    invite: 'I am always happy to meet curious minds, exchange ideas or explore new opportunities. Whether you have a question, a project or just want to say hello - my inbox is open.',
+    emailLabel: 'Email me at',
+    linkedinLabel: 'Find me on LinkedIn',
+  },
+  misc: { darkMode: 'Dark mode', lightMode: 'Light mode' },
+};
+
+const fr: typeof en = {
+  nav: { home: 'Accueil', about: 'A propos', journey: 'Parcours', skills: 'Competences', projects: 'Projets', contact: 'Contact', explore: 'Decouvrir mon travail' },
+  hero: {
+    role: 'Etudiante en Informatique de Gestion',
+    headlineA: 'Un esprit creatif',
+    headlineB: 'dans un monde numerique.',
+    intro: 'Je suis Ines, etudiante en informatique de gestion, passee par la rencontre entre la technologie et l imagination. J explore comment le design, les donnees et l innovation numerique faconnent des experiences memorables.',
+    cta: 'Decouvrir mon travail',
+    ctaSecondary: 'Me contacter',
+    scroll: 'Defiler',
+  },
+  film: { label: 'Un univers creatif, image par image' },
+  about: {
+    tag: 'A propos',
+    title: 'Curieuse de nature, creative par choix.',
+    p1: "Je suis etudiante en deuxieme annee d informatique de gestion, specialisee en E-Business a l ESSECT. Passionnee par le monde numerique et les nouvelles technologies, j aime explorer le developpement web, l innovation digitale et les idees creatives.",
+    p2: "Curieuse et adaptable, je suis toujours motivee pour apprendre, ameliorer mes competences et relever de nouveaux defis. Je m interesse particulierement a la combinaison de la technologie, de la creativite et de la resolution de problemes pour creer des solutions numeriques utiles.",
+    p3: '',
+    facts: [
+      { k: 'Etudes', v: 'Informatique de gestion — E-Business' },
+      { k: 'Ecole', v: 'ESSECT — deuxieme annee' },
+      { k: 'Interets', v: 'Developpement web & innovation digitale' },
+      { k: 'Etat d esprit', v: 'Curieuse, adaptable, creative' },
+    ],
+  },
+  journey: {
+    tag: 'Mon parcours',
+    title: 'Les etapes du chemin.',
+    subtitle: 'Les chapitres qui ont faconne mon parcours jusqu ici.',
+    items: [
+      { year: '2026 – Aujourd hui', title: 'Licence en informatique de gestion – E-Business', text: 'ESSECT – Ecole Superieure des Sciences Economiques et Commerciales de Tunis. Etudiante en deuxieme annee.' },
+      { year: '2024 – 2025', title: 'Baccalaureat en mathematiques', text: 'Baccalaureat tunisien.' },
+    ],
+  },
+  skills: {
+    tag: 'Competences & outils',
+    title: 'Ce que je peux apporter.',
+    languagesLabel: 'Langues',
+    groups: [
+      { title: 'Programmation & Developpement Web', items: ['C', 'Java (En cours d apprentissage)', 'HTML', 'CSS', 'JavaScript', 'Node.js'] },
+      { title: 'Bases de donnees & Donnees', items: ['SQL', 'Oracle'] },
+      { title: 'Technologies numeriques & Outils creatifs', items: ['Canva', 'Miro', 'Justinmind', 'Microsoft Word', 'Microsoft Excel', 'Microsoft PowerPoint'] },
+      { title: 'Competences humaines', items: ['Curiosity', 'Teamwork', 'Communication', 'Creativity', 'Adaptability'] },
+    ],
+    languages: [
+      { name: 'Arabe', level: 'Langue maternelle' },
+      { name: 'Francais', level: 'B1 (Intermediaire)' },
+      { name: 'Anglais', level: 'A2 (Elementaire)' },
+      { name: 'Espagnol', level: 'Connaissances de base' },
+    ],
+  },
+  projects: {
+    tag: 'Projets selectionnes',
+    title: 'Des idees qui prennent vie.',
+    subtitle: 'Une selection de projets de mon parcours en informatique de gestion.',
+    gallery: 'Galerie',
+    watch: 'Voir la demonstration',
+    projectType: 'Type de projet',
+    technologies: 'Technologies',
+    description: 'Description',
+    whatLearned: 'Ce que j ai appris',
+    mediaPlaceholder: 'Media bientot disponible',
+    explore: 'Decouvrir le projet',
+    close: 'Fermer',
+  },
+  contact: {
+    tag: 'Contact',
+    title: 'Creons quelque chose ensemble.',
+    invite: 'Je suis toujours ravie de rencontrer des esprits curieux, d echanger des idees ou d explorer de nouvelles opportunites. Une question, un projet, ou simplement envie de dire bonjour - ma boite mail vous est ouverte.',
+    emailLabel: 'Ecrivez-moi a',
+    linkedinLabel: 'Retrouvez-moi sur LinkedIn',
+  },
+  misc: { darkMode: 'Mode sombre', lightMode: 'Mode clair' },
+};
+
+export const translations: Record<Lang, typeof en> = { en, fr };
